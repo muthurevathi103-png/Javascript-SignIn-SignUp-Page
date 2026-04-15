@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta class="discription" content="signin page with javascript">
+  <title>SignIn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <form id="signinForm">
+    <h2>Sign In</h2>
+
+    <input type="email" id="loginEmail" placeholder="Email">
+    <small class="error" id="loginEmailError"></small>
+
+    <div class="password-box">
+      <input type="password" id="loginPassword" placeholder="Password">
+      <span onclick="togglePassword('loginPassword')">👁</span>
+    </div>
+    <small class="error" id="loginPasswordError"></small>
+
+    <button type="submit">Login</button>
+
+    <p>Don't have an account? <a href="signup.html">Signup</a></p>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta class="discription" content="signup page with javascript">
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <form id="signupForm">
+    <h2>Signup</h2>
+
+    <input type="text" id="name" placeholder="Full Name">
+    <small class="error" id="nameError"></small>
+
+    <input type="email" id="email" placeholder="Email">
+    <small class="error" id="emailError"></small>
+
+    <input type="text" id="phone" placeholder="Phone Number">
+    <small class="error" id="phoneError"></small>
+
+    <input type="text" id="city" placeholder="City">
+    <small class="error" id="cityError"></small>
+
+    <div class="password-box">
+      <input type="password" id="password" placeholder="Password">
+      <span onclick="togglePassword('password')">👁</span>
+    </div>
+    <small class="error" id="passwordError"></small>
+
+    <div class="password-box">
+      <input type="password" id="confirmPassword" placeholder="Confirm Password">
+      <span onclick="togglePassword('confirmPassword')">👁</span>
+    </div>
+    <small class="error" id="confirmError"></small>
+
+    <button type="submit">Signup</button>
+
+    <p>Already have an account? <a href="signin.html">SignIn</a></p>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
